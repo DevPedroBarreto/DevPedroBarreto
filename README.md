@@ -41,17 +41,6 @@ https://github.com/DevPedroBarreto/vue-study-project
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DevPedroBarreto&show_icons=true&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevPedroBarreto&layout=compact&theme=dark" />
-</p>
-
----
 
 ## 🚀 Objetivo
 
@@ -61,7 +50,7 @@ Me tornar um desenvolvedor front-end cada vez mais completo, dominando Vue.js e 
 
 ## 📫 Contato
 
-- LinkedIn: (coloca seu link aqui)
+- LinkedIn: https://www.linkedin.com/in/pedro-barreto-877665b9/
 - GitHub: https://github.com/DevPedroBarreto
 
 ---
